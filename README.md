@@ -4,13 +4,13 @@ Herramienta de control de calidad para convertir pesajes de envases en un report
 
 ## Probalo en un minuto
 
-Abrí `ejemplos/Reporte_demo.xlsx` en Excel. El lote ficticio tiene seis unidades iniciales y tres fuera del rango ilustrativo de 24 a 26 g (50 %). De los tres casos, uno quedó pendiente, uno volvió al rango y uno siguió fuera. Los límites son inclusivos. Los datos y límites son ficticios.
+Abrí `Reporte_demo.xlsx` en Excel. El lote ficticio tiene seis unidades iniciales y tres fuera del rango ilustrativo de 24 a 26 g (50 %). De los tres casos, uno quedó pendiente, uno volvió al rango y uno siguió fuera. Los límites son inclusivos. Los datos y límites son ficticios.
 
 ## Generar un reporte en Windows
 
 1. Extraé el ZIP completo. Instalá Python 3.9 o superior con el lanzador de Windows (py).
 2. Abrí `Abrir_en_Windows.bat`. La primera vez usa internet para instalar openpyxl en una carpeta local.
-3. Elegí `ejemplos/Pesajes_demo.xlsx` y luego un nombre para el reporte.
+3. Elegí `Pesajes_demo.xlsx` y luego un nombre para el reporte.
 4. Para usar tus datos, guardá una copia de `Plantilla.xlsx`. En la hoja Pesajes completá una fila por unidad y repetí el procedimiento. Cerrá el archivo de salida en Excel antes de regenerarlo.
 
 Ingresá producto, máquina, lote, ronda y unidad como valores fijos. Escribí mínimo, máximo y pesos en gramos como números de Excel. La combinación de los cinco identificadores debe ser única. Para lotes con ceros iniciales, usá formato de texto. Dejá la verificación vacía hasta tener la medición posterior al ajuste. Esta versión admite una verificación por registro.
@@ -32,7 +32,7 @@ Con Python 3.9 o superior, desde la carpeta del proyecto:
 
 ```sh
 python -m pip install -r requirements.txt
-python pesolote.py ejemplos/Pesajes_demo.xlsx Mi_reporte.xlsx
+python pesolote.py Pesajes_demo.xlsx Mi_reporte.xlsx
 ```
 
 Si ya existe la ruta de salida, el programa reemplaza ese reporte. El procesamiento de los libros se realiza localmente.
